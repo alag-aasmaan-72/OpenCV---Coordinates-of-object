@@ -1,0 +1,1 @@
+# OpenCV---Coordinates-of-object
